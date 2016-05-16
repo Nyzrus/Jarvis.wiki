@@ -1,4 +1,4 @@
 Sample Workflow
 
 
-[[https://github.com/nyzrus/Jarvis/images/loading.png|alt=octocat]]
+[[https://github.com/nyzrus/Jarvis/images/loading.png]]
