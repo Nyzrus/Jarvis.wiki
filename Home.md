@@ -1,4 +1,3 @@
 Sample Workflow
 
-
-<img src="https://github.com/Nyzrus/Jarvis/images/loading.png"></img>
+[[https://github.com/Nyzrus/Jarvis/tree/master/images/loading.png]]
