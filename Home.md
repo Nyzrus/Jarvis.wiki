@@ -1,4 +1,4 @@
 Sample Workflow
 
 
-[[Jarvis/images/loading.png]]
+[[https://github.com/Nyzrus/Jarvis/images/loading.png]]
